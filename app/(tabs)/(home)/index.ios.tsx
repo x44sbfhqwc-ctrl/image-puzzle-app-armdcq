@@ -26,7 +26,7 @@ type Tile = {
   isEmpty: boolean;
 };
 
-type Difficulty = 3 | 4 | 5;
+type Difficulty = 2 | 3 | 4 | 5;
 
 export default function HomeScreen() {
   const theme = useTheme();
@@ -285,7 +285,7 @@ export default function HomeScreen() {
           Difficulty
         </Text>
         <View style={styles.difficultyButtons}>
-          {([3, 4, 5] as Difficulty[]).map((size) => (
+          {([2, 3, 4, 5] as Difficulty[]).map((size) => (
             <TouchableOpacity
               key={size}
               style={[
