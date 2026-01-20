@@ -41,7 +41,8 @@
       "typedRoutes": true
     },
     "extra": {
-      "router": {}
+      "router": {},
+      "backendUrl": "https://u9m6s63gm3n93qh4abt7th637vxd4dsh.app.specular.dev"
     }
   },
   "scheme": "Image Puzzle"
