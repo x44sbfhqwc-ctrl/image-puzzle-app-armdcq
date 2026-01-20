@@ -19,6 +19,9 @@ import { LinearGradient } from "expo-linear-gradient";
 const { width: SCREEN_WIDTH } = Dimensions.get("window");
 const PUZZLE_SIZE = SCREEN_WIDTH - 48;
 
+// Default Monster Man image
+const DEFAULT_IMAGE = require("@/assets/images/37f461f7-4c56-441f-93d0-c19dc03946c2.jpeg");
+
 type Tile = {
   id: number;
   position: number;
@@ -189,36 +192,20 @@ export default function HomeScreen() {
         activeOpacity={0.7}
       >
         {!tile.isEmpty && (
-          <>
-            {imageUri ? (
-              <Image
-                source={{ uri: imageUri }}
-                style={[
-                  styles.tileImage,
-                  {
-                    width: PUZZLE_SIZE,
-                    height: PUZZLE_SIZE,
-                    transform: [
-                      { translateX: -sourceCol * tileSize },
-                      { translateY: -sourceRow * tileSize },
-                    ],
-                  },
-                ]}
-              />
-            ) : (
-              <LinearGradient
-                colors={[
-                  theme.dark ? "#6366f1" : "#818cf8",
-                  theme.dark ? "#8b5cf6" : "#a78bfa",
-                ]}
-                start={{ x: 0, y: 0 }}
-                end={{ x: 1, y: 1 }}
-                style={styles.tileGradient}
-              >
-                <Text style={styles.tileNumber}>{tile.id + 1}</Text>
-              </LinearGradient>
-            )}
-          </>
+          <Image
+            source={imageUri ? { uri: imageUri } : DEFAULT_IMAGE}
+            style={[
+              styles.tileImage,
+              {
+                width: PUZZLE_SIZE,
+                height: PUZZLE_SIZE,
+                transform: [
+                  { translateX: -sourceCol * tileSize },
+                  { translateY: -sourceRow * tileSize },
+                ],
+              },
+            ]}
+          />
         )}
       </TouchableOpacity>
     );
@@ -231,7 +218,7 @@ export default function HomeScreen() {
     >
       <View style={styles.header}>
         <Text style={[styles.title, { color: theme.colors.text }]}>
-          Image Puzzle
+          Monster Man Puzzle
         </Text>
         <Text style={[styles.subtitle, { color: theme.dark ? "#98989D" : "#666" }]}>
           Slide tiles to solve the puzzle

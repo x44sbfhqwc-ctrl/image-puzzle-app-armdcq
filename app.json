@@ -1,14 +1,15 @@
+
 {
   "expo": {
-    "name": "Image Puzzle",
-    "slug": "Image Puzzle",
+    "name": "Monster Man Puzzle",
+    "slug": "monster-man-puzzle",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/590f5486-b1fe-42e2-966f-1a4b8f5e80be.jpeg",
+    "icon": "./assets/images/37f461f7-4c56-441f-93d0-c19dc03946c2.jpeg",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/images/590f5486-b1fe-42e2-966f-1a4b8f5e80be.jpeg",
+      "image": "./assets/images/37f461f7-4c56-441f-93d0-c19dc03946c2.jpeg",
       "resizeMode": "contain",
       "backgroundColor": "#FFFFFF"
     },
@@ -21,14 +22,14 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/590f5486-b1fe-42e2-966f-1a4b8f5e80be.jpeg",
+        "foregroundImage": "./assets/images/37f461f7-4c56-441f-93d0-c19dc03946c2.jpeg",
         "backgroundColor": "#FFFFFF"
       },
       "edgeToEdgeEnabled": true,
       "package": "com.anonymous.Natively"
     },
     "web": {
-      "favicon": "./assets/images/590f5486-b1fe-42e2-966f-1a4b8f5e80be.jpeg",
+      "favicon": "./assets/images/37f461f7-4c56-441f-93d0-c19dc03946c2.jpeg",
       "bundler": "metro"
     },
     "plugins": [
@@ -45,5 +46,5 @@
       "backendUrl": "https://u9m6s63gm3n93qh4abt7th637vxd4dsh.app.specular.dev"
     }
   },
-  "scheme": "Image Puzzle"
+  "scheme": "monster-man-puzzle"
 }
